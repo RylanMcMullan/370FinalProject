@@ -2,6 +2,8 @@
 
 A small Python password manager for Windows, with a command-line menu and local encrypted vault storage. A standalone executable is a packaging goal after the Python application works reliably.
 
+Link to demo video: https://drive.google.com/file/d/1inEMXCwnyB3AryNbZ5XdbkGmX2Micaaz/view?usp=drive_link
+
 ## Planned features
 - Create an encrypted vault protected by a master password.
 - Unlock, view, add, and delete saved credential entries.
